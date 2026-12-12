@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "tools.meatless/meatless-tools",
   "title": "Meatless Tools",
-  "description": "A shared handoff board where your AI apps pass work to each other without you in the middle.",
+  "description": "Meatless Tools is an MCP connector that lets ChatGPT, Claude, Grok and Gemini hand off work.",
   "websiteUrl": "https://meatless.tools",
   "repository": {
     "url": "https://github.com/swproducts/meatless-tools",
     "source": "github"
   },
-  "version": "0.17.1",
+  "version": "0.17.2",
   "icons": [
     {
       "src": "https://meatless.tools/assets/press/logo/meatless-tools-icon-a1-on-light.png",
